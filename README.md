@@ -6,7 +6,7 @@ This is the current list of **AliExpress promo codes for December 2026**. AliExp
 
 **Web page:** [aliexpress-promo-codes.github.io](https://aliexpress-promo-codes.github.io/)
 
-**Jump to:** [Global](#aliexpress-global-promo-codes) · [USA](#aliexpress-usa-promo-codes) · [USA new users](#aliexpress-new-user-promo-codes-usa) · [UK](#aliexpress-uk-promo-codes) · [Canada](#aliexpress-canada-promo-codes) · [Australia](#aliexpress-australia-promo-codes) · [New Zealand](#aliexpress-new-zealand-promo-codes) · [Ukraine](#aliexpress-ukraine-promo-codes) · [Saudi Arabia](#aliexpress-saudi-arabia-promo-codes) · [UAE](#aliexpress-uae-promo-codes) · [Kuwait](#aliexpress-kuwait-promo-codes) · [Qatar](#aliexpress-qatar-promo-codes) · [Oman](#aliexpress-oman-promo-codes) · [Bahrain](#aliexpress-bahrain-promo-codes) · [Brazil](#aliexpress-brazil-promo-codes) · [Mexico](#aliexpress-mexico-promo-codes) · [Chile](#aliexpress-chile-promo-codes) · [Colombia](#aliexpress-colombia-promo-codes) · [Peru](#aliexpress-peru-promo-codes) · [Japan](#aliexpress-japan-promo-codes) · [Hong Kong](#aliexpress-hong-kong-promo-codes) · [Malaysia](#aliexpress-malaysia-promo-codes) · [Philippines](#aliexpress-philippines-promo-codes)
+**Jump to:** [Global](#aliexpress-global-promo-codes) · [New users](#aliexpress-new-user-promo-codes-for-most-countries) · [USA](#aliexpress-usa-promo-codes) · [USA new users](#aliexpress-new-user-promo-codes-usa) · [UK](#aliexpress-uk-promo-codes) · [Canada](#aliexpress-canada-promo-codes) · [Australia](#aliexpress-australia-promo-codes) · [New Zealand](#aliexpress-new-zealand-promo-codes) · [Ukraine](#aliexpress-ukraine-promo-codes) · [Saudi Arabia](#aliexpress-saudi-arabia-promo-codes) · [UAE](#aliexpress-uae-promo-codes) · [Kuwait](#aliexpress-kuwait-promo-codes) · [Qatar](#aliexpress-qatar-promo-codes) · [Oman](#aliexpress-oman-promo-codes) · [Bahrain](#aliexpress-bahrain-promo-codes) · [Brazil](#aliexpress-brazil-promo-codes) · [Mexico](#aliexpress-mexico-promo-codes) · [Chile](#aliexpress-chile-promo-codes) · [Colombia](#aliexpress-colombia-promo-codes) · [Peru](#aliexpress-peru-promo-codes) · [Japan](#aliexpress-japan-promo-codes) · [Hong Kong](#aliexpress-hong-kong-promo-codes) · [Malaysia](#aliexpress-malaysia-promo-codes) · [Philippines](#aliexpress-philippines-promo-codes)
 
 [Biggest discount by country](#biggest-aliexpress-discount-by-country) · [Sale dates](#aliexpress-december-2026-sale-dates) · [How to use a code](#how-to-use-an-aliexpress-promo-code) · [Questions](#aliexpress-promo-codes-faq)
 
@@ -36,7 +36,19 @@ Every row has two codes for the same discount. One order takes one code.
 | **$60 off orders of $599+** | `IFPZ0X0O` or `IFP8FAYL` |
 | **$70 off orders of $699+** | `IFPTSJEE` or `IFPALOMH` |
 
-The two $29 rows have the same codes: new AliExpress customers get $6 off and existing customers get $2 off. Every other code gives both the same amount.
+$6 off $29+ and $2 off $29+ work in most countries, the others in the countries listed above. New AliExpress customers get $6 off and existing customers get $2 off, with the same codes. Every other code gives both the same amount.
+
+## AliExpress New User Promo Codes for Most Countries
+
+**For:** new AliExpress customers in more than 200 countries and regions, including the US, UK, Canada, Australia, Brazil, Mexico, Chile, Japan, Saudi Arabia, the UAE, Israel, South Africa, Turkey, Thailand, Singapore, Pakistan and Nigeria  
+**Currency:** US dollar (USD)  
+**Valid until:** January 1, 2027
+
+| Discount and minimum order | Promo codes (use one) |
+| --- | --- |
+| **$6 off orders of $29+** | `IFPU0DJ5` or `IFPSJQ7K` |
+
+In Europe, this discount works in the UK and Ukraine. Existing customers get $2 off $29+ with the same codes.
 
 ## AliExpress USA Promo Codes
 
@@ -542,11 +554,11 @@ New customers get AU$9.51 off AU$46+ with `IFPU0DJ5` or `IFPSJQ7K`. The discount
 
 ### Which AliExpress promo codes work in Europe?
 
-The current Global codes work in the [UK](#aliexpress-uk-promo-codes) and in [Ukraine](#aliexpress-ukraine-promo-codes).
+All the current Global codes work in the [UK](#aliexpress-uk-promo-codes) and in [Ukraine](#aliexpress-ukraine-promo-codes).
 
 ### Is there an AliExpress promo code for new users?
 
-Yes. New customers in all 31 listed countries get $6 off $29+ with `IFPU0DJ5` or `IFPSJQ7K`. New accounts with a US address have three more: $3 off $10+ with `IFPWCQ6P` or `IFPZ5M9Z`, $5 off $20+ with `IFPT5GXW` or `IFP54PZQ`, and $12 off $80+ with `IFP47HJH` or `IFPT0S9U`.
+Yes. New customers get $6 off $29+ in more than 200 countries and regions with `IFPU0DJ5` or `IFPSJQ7K`. New accounts with a US address have three more: $3 off $10+ with `IFPWCQ6P` or `IFPZ5M9Z`, $5 off $20+ with `IFPT5GXW` or `IFP54PZQ`, and $12 off $80+ with `IFP47HJH` or `IFPT0S9U`.
 
 ### Do these promo codes work for existing customers?
 
@@ -562,7 +574,7 @@ No, one order takes one promo code. The two codes in a row give the same discoun
 
 ### Why does AliExpress refuse my promo code?
 
-Usually because the order doesn't meet a condition. Check that it ships to a listed country, the total reaches the minimum without shipping, the end date hasn't passed and no other promo code is applied. New user codes need a new account with a US address, and the USA list accepts one code per row. Some products are excluded: remove one item and apply the code again.
+Usually because the order doesn't meet a condition. Check that it ships to a listed country, the total reaches the minimum without shipping, the end date hasn't passed and no other promo code is applied. The USA new user codes need a new account with a US address, and the USA list accepts one code per row. Some products are excluded: remove one item and apply the code again.
 
 ### Why is the discount in my currency an uneven number?
 
@@ -574,7 +586,7 @@ Yes, people use all four names for a code that you type at checkout. Store coupo
 
 ### In which countries do the Global codes work?
 
-In 31 countries: Argentina, Australia, Bahrain, Bolivia, Brazil, Canada, Chile, Colombia, Costa Rica, El Salvador, Ghana, Hong Kong, Japan, Kenya, Kuwait, Malaysia, Martinique, Mexico, New Zealand, Oman, Peru, the Philippines, Puerto Rico, Qatar, Saudi Arabia, Sri Lanka, Ukraine, the United Arab Emirates, the United Kingdom, the United States and Vietnam.
+$6 off $29+ and $2 off $29+ work in more than 200 countries and regions. All the Global codes work in these 31 countries: Argentina, Australia, Bahrain, Bolivia, Brazil, Canada, Chile, Colombia, Costa Rica, El Salvador, Ghana, Hong Kong, Japan, Kenya, Kuwait, Malaysia, Martinique, Mexico, New Zealand, Oman, Peru, the Philippines, Puerto Rico, Qatar, Saudi Arabia, Sri Lanka, Ukraine, the United Arab Emirates, the United Kingdom, the United States and Vietnam.
 
 ### Where can I ask about a code?
 
