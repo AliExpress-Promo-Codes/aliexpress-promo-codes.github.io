@@ -29,7 +29,8 @@ Every row has two codes for the same discount. One order takes one code.
 
 | Discount and minimum order | Promo codes (use one) |
 | --- | --- |
-| **$6 off orders of $29+** for new customers, **$2 off** for existing customers | `IFPU0DJ5` or `IFPSJQ7K` |
+| **$6 off orders of $29+** (new user) | `IFPU0DJ5` or `IFPSJQ7K` |
+| **$2 off orders of $29+** | `IFPU0DJ5` or `IFPSJQ7K` |
 | **$6 off orders of $59+** | `IFPRKGR3` or `IFPPCTGR` |
 | **$9 off orders of $89+** | `IFPRX7HF` or `IFPMEJKB` |
 | **$16 off orders of $149+** | `IFPN9SLT` or `IFPKPI5K` |
@@ -40,7 +41,7 @@ Every row has two codes for the same discount. One order takes one code.
 | **$60 off orders of $599+** | `IFPZ0X0O` or `IFP8FAYL` |
 | **$70 off orders of $699+** | `IFPTSJEE` or `IFPALOMH` |
 
-The first discount depends on your account: new AliExpress customers get $6 off and existing customers get $2 off, with the same code. Every other code gives both the same amount.
+The two $29 rows have the same codes: new AliExpress customers get $6 off and existing customers get $2 off. Every other code gives both the same amount.
 
 ## AliExpress USA Promo Codes
 
@@ -80,7 +81,8 @@ On this list, AliExpress accepts only one of the two codes in a row. US orders c
 
 | Discount and minimum order | Promo codes (use one) |
 | --- | --- |
-| **£4.84 off orders of £24+** for new customers, **£1.61 off** for existing customers | `IFPU0DJ5` or `IFPSJQ7K` |
+| **£4.84 off orders of £24+** (new user) | `IFPU0DJ5` or `IFPSJQ7K` |
+| **£1.61 off orders of £24+** | `IFPU0DJ5` or `IFPSJQ7K` |
 | **£4.84 off orders of £48+** | `IFPRKGR3` or `IFPPCTGR` |
 | **£7.26 off orders of £72+** | `IFPRX7HF` or `IFPMEJKB` |
 | **£12.91 off orders of £121+** | `IFPN9SLT` or `IFPKPI5K` |
@@ -99,7 +101,8 @@ On this list, AliExpress accepts only one of the two codes in a row. US orders c
 
 | Discount and minimum order | Promo codes (use one) |
 | --- | --- |
-| **C$8.88 off orders of C$43+** for new customers, **C$2.96 off** for existing customers | `IFPU0DJ5` or `IFPSJQ7K` |
+| **C$8.88 off orders of C$43+** (new user) | `IFPU0DJ5` or `IFPSJQ7K` |
+| **C$2.96 off orders of C$43+** | `IFPU0DJ5` or `IFPSJQ7K` |
 | **C$8.88 off orders of C$88+** | `IFPRKGR3` or `IFPPCTGR` |
 | **C$13.33 off orders of C$132+** | `IFPRX7HF` or `IFPMEJKB` |
 | **C$23.69 off orders of C$221+** | `IFPN9SLT` or `IFPKPI5K` |
@@ -118,7 +121,8 @@ On this list, AliExpress accepts only one of the two codes in a row. US orders c
 
 | Discount and minimum order | Promo codes (use one) |
 | --- | --- |
-| **AU$9.51 off orders of AU$46+** for new customers, **AU$3.17 off** for existing customers | `IFPU0DJ5` or `IFPSJQ7K` |
+| **AU$9.51 off orders of AU$46+** (new user) | `IFPU0DJ5` or `IFPSJQ7K` |
+| **AU$3.17 off orders of AU$46+** | `IFPU0DJ5` or `IFPSJQ7K` |
 | **AU$9.51 off orders of AU$94+** | `IFPRKGR3` or `IFPPCTGR` |
 | **AU$14.26 off orders of AU$141+** | `IFPRX7HF` or `IFPMEJKB` |
 | **AU$25.35 off orders of AU$237+** | `IFPN9SLT` or `IFPKPI5K` |
@@ -137,7 +141,8 @@ On this list, AliExpress accepts only one of the two codes in a row. US orders c
 
 | Discount and minimum order | Promo codes (use one) |
 | --- | --- |
-| **NZ$11.52 off orders of NZ$56+** for new customers, **NZ$3.84 off** for existing customers | `IFPU0DJ5` or `IFPSJQ7K` |
+| **NZ$11.52 off orders of NZ$56+** (new user) | `IFPU0DJ5` or `IFPSJQ7K` |
+| **NZ$3.84 off orders of NZ$56+** | `IFPU0DJ5` or `IFPSJQ7K` |
 | **NZ$11.52 off orders of NZ$114+** | `IFPRKGR3` or `IFPPCTGR` |
 | **NZ$17.28 off orders of NZ$171+** | `IFPRX7HF` or `IFPMEJKB` |
 | **NZ$30.71 off orders of NZ$287+** | `IFPN9SLT` or `IFPKPI5K` |
@@ -156,7 +161,8 @@ On this list, AliExpress accepts only one of the two codes in a row. US orders c
 
 | Discount and minimum order | Promo codes (use one) |
 | --- | --- |
-| **UAH 299.57 off orders of UAH 1,448+** for new customers, **UAH 99.86 off** for existing customers | `IFPU0DJ5` or `IFPSJQ7K` |
+| **UAH 299.57 off orders of UAH 1,448+** (new user) | `IFPU0DJ5` or `IFPSJQ7K` |
+| **UAH 99.86 off orders of UAH 1,448+** | `IFPU0DJ5` or `IFPSJQ7K` |
 | **UAH 299.57 off orders of UAH 2,946+** | `IFPRKGR3` or `IFPPCTGR` |
 | **UAH 449.36 off orders of UAH 4,444+** | `IFPRX7HF` or `IFPMEJKB` |
 | **UAH 798.86 off orders of UAH 7,440+** | `IFPN9SLT` or `IFPKPI5K` |
@@ -175,7 +181,8 @@ On this list, AliExpress accepts only one of the two codes in a row. US orders c
 
 | Discount and minimum order | Promo codes (use one) |
 | --- | --- |
-| **SAR 23.12 off orders of SAR 112+** for new customers, **SAR 7.71 off** for existing customers | `IFPU0DJ5` or `IFPSJQ7K` |
+| **SAR 23.12 off orders of SAR 112+** (new user) | `IFPU0DJ5` or `IFPSJQ7K` |
+| **SAR 7.71 off orders of SAR 112+** | `IFPU0DJ5` or `IFPSJQ7K` |
 | **SAR 23.12 off orders of SAR 228+** | `IFPRKGR3` or `IFPPCTGR` |
 | **SAR 34.68 off orders of SAR 343+** | `IFPRX7HF` or `IFPMEJKB` |
 | **SAR 61.65 off orders of SAR 575+** | `IFPN9SLT` or `IFPKPI5K` |
@@ -194,7 +201,8 @@ On this list, AliExpress accepts only one of the two codes in a row. US orders c
 
 | Discount and minimum order | Promo codes (use one) |
 | --- | --- |
-| **AED 22.70 off orders of AED 110+** for new customers, **AED 7.57 off** for existing customers | `IFPU0DJ5` or `IFPSJQ7K` |
+| **AED 22.70 off orders of AED 110+** (new user) | `IFPU0DJ5` or `IFPSJQ7K` |
+| **AED 7.57 off orders of AED 110+** | `IFPU0DJ5` or `IFPSJQ7K` |
 | **AED 22.70 off orders of AED 224+** | `IFPRKGR3` or `IFPPCTGR` |
 | **AED 34.05 off orders of AED 337+** | `IFPRX7HF` or `IFPMEJKB` |
 | **AED 60.54 off orders of AED 564+** | `IFPN9SLT` or `IFPKPI5K` |
@@ -213,7 +221,8 @@ On this list, AliExpress accepts only one of the two codes in a row. US orders c
 
 | Discount and minimum order | Promo codes (use one) |
 | --- | --- |
-| **KWD 1.95 off orders of KWD 10+** for new customers, **KWD 0.65 off** for existing customers | `IFPU0DJ5` or `IFPSJQ7K` |
+| **KWD 1.95 off orders of KWD 10+** (new user) | `IFPU0DJ5` or `IFPSJQ7K` |
+| **KWD 0.65 off orders of KWD 10+** | `IFPU0DJ5` or `IFPSJQ7K` |
 | **KWD 1.95 off orders of KWD 20+** | `IFPRKGR3` or `IFPPCTGR` |
 | **KWD 2.92 off orders of KWD 29+** | `IFPRX7HF` or `IFPMEJKB` |
 | **KWD 5.19 off orders of KWD 49+** | `IFPN9SLT` or `IFPKPI5K` |
@@ -232,7 +241,8 @@ On this list, AliExpress accepts only one of the two codes in a row. US orders c
 
 | Discount and minimum order | Promo codes (use one) |
 | --- | --- |
-| **QAR 22.65 off orders of QAR 110+** for new customers, **QAR 7.55 off** for existing customers | `IFPU0DJ5` or `IFPSJQ7K` |
+| **QAR 22.65 off orders of QAR 110+** (new user) | `IFPU0DJ5` or `IFPSJQ7K` |
+| **QAR 7.55 off orders of QAR 110+** | `IFPU0DJ5` or `IFPSJQ7K` |
 | **QAR 22.65 off orders of QAR 223+** | `IFPRKGR3` or `IFPPCTGR` |
 | **QAR 33.97 off orders of QAR 336+** | `IFPRX7HF` or `IFPMEJKB` |
 | **QAR 60.39 off orders of QAR 563+** | `IFPN9SLT` or `IFPKPI5K` |
@@ -251,7 +261,8 @@ On this list, AliExpress accepts only one of the two codes in a row. US orders c
 
 | Discount and minimum order | Promo codes (use one) |
 | --- | --- |
-| **OMR 2.39 off orders of OMR 12+** for new customers, **OMR 0.80 off** for existing customers | `IFPU0DJ5` or `IFPSJQ7K` |
+| **OMR 2.39 off orders of OMR 12+** (new user) | `IFPU0DJ5` or `IFPSJQ7K` |
+| **OMR 0.80 off orders of OMR 12+** | `IFPU0DJ5` or `IFPSJQ7K` |
 | **OMR 2.39 off orders of OMR 24+** | `IFPRKGR3` or `IFPPCTGR` |
 | **OMR 3.59 off orders of OMR 36+** | `IFPRX7HF` or `IFPMEJKB` |
 | **OMR 6.38 off orders of OMR 60+** | `IFPN9SLT` or `IFPKPI5K` |
@@ -270,7 +281,8 @@ On this list, AliExpress accepts only one of the two codes in a row. US orders c
 
 | Discount and minimum order | Promo codes (use one) |
 | --- | --- |
-| **BHD 2.34 off orders of BHD 12+** for new customers, **BHD 0.78 off** for existing customers | `IFPU0DJ5` or `IFPSJQ7K` |
+| **BHD 2.34 off orders of BHD 12+** (new user) | `IFPU0DJ5` or `IFPSJQ7K` |
+| **BHD 0.78 off orders of BHD 12+** | `IFPU0DJ5` or `IFPSJQ7K` |
 | **BHD 2.34 off orders of BHD 24+** | `IFPRKGR3` or `IFPPCTGR` |
 | **BHD 3.51 off orders of BHD 35+** | `IFPRX7HF` or `IFPMEJKB` |
 | **BHD 6.25 off orders of BHD 59+** | `IFPN9SLT` or `IFPKPI5K` |
@@ -289,7 +301,8 @@ On this list, AliExpress accepts only one of the two codes in a row. US orders c
 
 | Discount and minimum order | Promo codes (use one) |
 | --- | --- |
-| **R$37.39 off orders of R$181+** for new customers, **R$12.46 off** for existing customers | `IFPU0DJ5` or `IFPSJQ7K` |
+| **R$37.39 off orders of R$181+** (new user) | `IFPU0DJ5` or `IFPSJQ7K` |
+| **R$12.46 off orders of R$181+** | `IFPU0DJ5` or `IFPSJQ7K` |
 | **R$37.39 off orders of R$368+** | `IFPRKGR3` or `IFPPCTGR` |
 | **R$56.08 off orders of R$555+** | `IFPRX7HF` or `IFPMEJKB` |
 | **R$99.69 off orders of R$929+** | `IFPN9SLT` or `IFPKPI5K` |
@@ -308,7 +321,8 @@ On this list, AliExpress accepts only one of the two codes in a row. US orders c
 
 | Discount and minimum order | Promo codes (use one) |
 | --- | --- |
-| **MX$122.20 off orders of MX$591+** for new customers, **MX$40.73 off** for existing customers | `IFPU0DJ5` or `IFPSJQ7K` |
+| **MX$122.20 off orders of MX$591+** (new user) | `IFPU0DJ5` or `IFPSJQ7K` |
+| **MX$40.73 off orders of MX$591+** | `IFPU0DJ5` or `IFPSJQ7K` |
 | **MX$122.20 off orders of MX$1,202+** | `IFPRKGR3` or `IFPPCTGR` |
 | **MX$183.31 off orders of MX$1,813+** | `IFPRX7HF` or `IFPMEJKB` |
 | **MX$325.88 off orders of MX$3,035+** | `IFPN9SLT` or `IFPKPI5K` |
@@ -327,7 +341,8 @@ On this list, AliExpress accepts only one of the two codes in a row. US orders c
 
 | Discount and minimum order | Promo codes (use one) |
 | --- | --- |
-| **CLP 6,276 off orders of CLP 30,333+** for new customers, **CLP 2,092 off** for existing customers | `IFPU0DJ5` or `IFPSJQ7K` |
+| **CLP 6,276 off orders of CLP 30,333+** (new user) | `IFPU0DJ5` or `IFPSJQ7K` |
+| **CLP 2,092 off orders of CLP 30,333+** | `IFPU0DJ5` or `IFPSJQ7K` |
 | **CLP 6,276 off orders of CLP 61,712+** | `IFPRKGR3` or `IFPPCTGR` |
 | **CLP 9,414 off orders of CLP 93,092+** | `IFPRX7HF` or `IFPMEJKB` |
 | **CLP 16,736 off orders of CLP 155,850+** | `IFPN9SLT` or `IFPKPI5K` |
@@ -346,7 +361,8 @@ On this list, AliExpress accepts only one of the two codes in a row. US orders c
 
 | Discount and minimum order | Promo codes (use one) |
 | --- | --- |
-| **COP 21,196.45 off orders of COP 102,450+** for new customers, **COP 7,065.48 off** for existing customers | `IFPU0DJ5` or `IFPSJQ7K` |
+| **COP 21,196.45 off orders of COP 102,450+** (new user) | `IFPU0DJ5` or `IFPSJQ7K` |
+| **COP 7,065.48 off orders of COP 102,450+** | `IFPU0DJ5` or `IFPSJQ7K` |
 | **COP 21,196.45 off orders of COP 208,432+** | `IFPRKGR3` or `IFPPCTGR` |
 | **COP 31,794.68 off orders of COP 314,415+** | `IFPRX7HF` or `IFPMEJKB` |
 | **COP 56,523.87 off orders of COP 526,379+** | `IFPN9SLT` or `IFPKPI5K` |
@@ -365,7 +381,8 @@ On this list, AliExpress accepts only one of the two codes in a row. US orders c
 
 | Discount and minimum order | Promo codes (use one) |
 | --- | --- |
-| **PEN 21.54 off orders of PEN 105+** for new customers, **PEN 7.18 off** for existing customers | `IFPU0DJ5` or `IFPSJQ7K` |
+| **PEN 21.54 off orders of PEN 105+** (new user) | `IFPU0DJ5` or `IFPSJQ7K` |
+| **PEN 7.18 off orders of PEN 105+** | `IFPU0DJ5` or `IFPSJQ7K` |
 | **PEN 21.54 off orders of PEN 212+** | `IFPRKGR3` or `IFPPCTGR` |
 | **PEN 32.30 off orders of PEN 320+** | `IFPRX7HF` or `IFPMEJKB` |
 | **PEN 57.43 off orders of PEN 535+** | `IFPN9SLT` or `IFPKPI5K` |
@@ -384,7 +401,8 @@ On this list, AliExpress accepts only one of the two codes in a row. US orders c
 
 | Discount and minimum order | Promo codes (use one) |
 | --- | --- |
-| **¥991 off orders of ¥4,790+** for new customers, **¥330 off** for existing customers | `IFPU0DJ5` or `IFPSJQ7K` |
+| **¥991 off orders of ¥4,790+** (new user) | `IFPU0DJ5` or `IFPSJQ7K` |
+| **¥330 off orders of ¥4,790+** | `IFPU0DJ5` or `IFPSJQ7K` |
 | **¥991 off orders of ¥9,745+** | `IFPRKGR3` or `IFPPCTGR` |
 | **¥1,487 off orders of ¥14,700+** | `IFPRX7HF` or `IFPMEJKB` |
 | **¥2,643 off orders of ¥24,610+** | `IFPN9SLT` or `IFPKPI5K` |
@@ -403,7 +421,8 @@ On this list, AliExpress accepts only one of the two codes in a row. US orders c
 
 | Discount and minimum order | Promo codes (use one) |
 | --- | --- |
-| **HK$47.89 off orders of HK$232+** for new customers, **HK$15.96 off** for existing customers | `IFPU0DJ5` or `IFPSJQ7K` |
+| **HK$47.89 off orders of HK$232+** (new user) | `IFPU0DJ5` or `IFPSJQ7K` |
+| **HK$15.96 off orders of HK$232+** | `IFPU0DJ5` or `IFPSJQ7K` |
 | **HK$47.89 off orders of HK$471+** | `IFPRKGR3` or `IFPPCTGR` |
 | **HK$71.84 off orders of HK$711+** | `IFPRX7HF` or `IFPMEJKB` |
 | **HK$127.72 off orders of HK$1,190+** | `IFPN9SLT` or `IFPKPI5K` |
@@ -422,7 +441,8 @@ On this list, AliExpress accepts only one of the two codes in a row. US orders c
 
 | Discount and minimum order | Promo codes (use one) |
 | --- | --- |
-| **MYR 25.96 off orders of MYR 126+** for new customers, **MYR 8.66 off** for existing customers | `IFPU0DJ5` or `IFPSJQ7K` |
+| **MYR 25.96 off orders of MYR 126+** (new user) | `IFPU0DJ5` or `IFPSJQ7K` |
+| **MYR 8.66 off orders of MYR 126+** | `IFPU0DJ5` or `IFPSJQ7K` |
 | **MYR 25.96 off orders of MYR 256+** | `IFPRKGR3` or `IFPPCTGR` |
 | **MYR 38.95 off orders of MYR 386+** | `IFPRX7HF` or `IFPMEJKB` |
 | **MYR 69.24 off orders of MYR 645+** | `IFPN9SLT` or `IFPKPI5K` |
@@ -441,7 +461,8 @@ On this list, AliExpress accepts only one of the two codes in a row. US orders c
 
 | Discount and minimum order | Promo codes (use one) |
 | --- | --- |
-| **PHP 402.48 off orders of PHP 1,946+** for new customers, **PHP 134.16 off** for existing customers | `IFPU0DJ5` or `IFPSJQ7K` |
+| **PHP 402.48 off orders of PHP 1,946+** (new user) | `IFPU0DJ5` or `IFPSJQ7K` |
+| **PHP 134.16 off orders of PHP 1,946+** | `IFPU0DJ5` or `IFPSJQ7K` |
 | **PHP 402.48 off orders of PHP 3,958+** | `IFPRKGR3` or `IFPPCTGR` |
 | **PHP 603.71 off orders of PHP 5,971+** | `IFPRX7HF` or `IFPMEJKB` |
 | **PHP 1,073.27 off orders of PHP 9,995+** | `IFPN9SLT` or `IFPKPI5K` |
