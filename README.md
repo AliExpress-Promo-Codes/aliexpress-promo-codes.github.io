@@ -1,6 +1,6 @@
 # AliExpress Promo Codes December 2026: Global, USA, UK and Canada Coupon Codes
 
-**Last updated:** <time datetime="2026-12-17">December 17, 2026</time>
+**Last updated:** <time datetime="2026-12-20">December 20, 2026</time>
 
 This is the current list of **AliExpress promo codes for December 2026**. AliExpress replaced its Global codes on December 17, and this page has the new ones. All codes on this page are valid until **January 1, 2027**. The biggest discounts are **$70 off $699+** in 31 countries with `IFPTSJEE` or `IFPALOMH`, **$58 off $420+** in the USA with `IFPX9BOB` or `IFPHKKRO`, **£56.47 off £564+** in the UK and **C$103.64 off C$1,035+** in Canada with the same codes as the $70 discount. New customers get **$6 off $29+** with `IFPU0DJ5` or `IFPSJQ7K`, and new US accounts get up to **$12 off $80+** with `IFP47HJH` or `IFPT0S9U`.
 
@@ -20,7 +20,7 @@ Every row has two codes for the same discount. One order takes one code.
 
 **Countries:** Argentina, Australia, Bahrain, Bolivia, Brazil, Canada, Chile, Colombia, Costa Rica, El Salvador, Ghana, Hong Kong, Japan, Kenya, Kuwait, Malaysia, Martinique, Mexico, New Zealand, Oman, Peru, the Philippines, Puerto Rico, Qatar, Saudi Arabia, Sri Lanka, Ukraine, the United Arab Emirates, the United Kingdom, the United States and Vietnam  
 **Currency:** US dollar (USD). Your own currency is further down, or AliExpress converts the amount for you.  
-**Valid until:** January 1, 2027
+**Valid:** December 20, 2026 to January 1, 2027
 
 | Discount and minimum order | Promo codes (use one) |
 | --- | --- |
@@ -42,7 +42,7 @@ $6 off $29+ and $2 off $29+ work in most countries, the others in the countries 
 
 **For:** new AliExpress customers in more than 200 countries and regions, including the US, UK, Canada, Australia, Brazil, Mexico, Chile, Japan, Saudi Arabia, the UAE, Israel, South Africa, Turkey, Thailand, Singapore, Pakistan and Nigeria  
 **Currency:** US dollar (USD)  
-**Valid until:** January 1, 2027
+**Valid:** December 20, 2026 to January 1, 2027
 
 | Discount and minimum order | Promo codes (use one) |
 | --- | --- |
@@ -54,7 +54,7 @@ In Europe, this discount works in the UK and Ukraine. Existing customers get $2 
 
 **Country:** United States (US shipping address only)  
 **Currency:** US dollar (USD)  
-**Valid until:** January 1, 2027
+**Valid:** December 20, 2026 to January 1, 2027
 
 | Discount and minimum order | Promo codes (use one) |
 | --- | --- |
@@ -72,7 +72,7 @@ On this list, AliExpress accepts only one of the two codes in a row. US orders c
 
 **For:** new AliExpress accounts with a US address  
 **Currency:** US dollar (USD)  
-**Valid until:** January 1, 2027
+**Valid:** December 20, 2026 to January 1, 2027
 
 | Discount and minimum order | Promo codes (use one) |
 | --- | --- |
@@ -84,7 +84,7 @@ On this list, AliExpress accepts only one of the two codes in a row. US orders c
 
 **Country:** United Kingdom  
 **Currency:** British pound (GBP)  
-**Valid until:** January 1, 2027
+**Valid:** December 20, 2026 to January 1, 2027
 
 | Discount and minimum order | Promo codes (use one) |
 | --- | --- |
@@ -104,7 +104,7 @@ On this list, AliExpress accepts only one of the two codes in a row. US orders c
 
 **Country:** Canada  
 **Currency:** Canadian dollar (CAD)  
-**Valid until:** January 1, 2027
+**Valid:** December 20, 2026 to January 1, 2027
 
 | Discount and minimum order | Promo codes (use one) |
 | --- | --- |
@@ -124,7 +124,7 @@ On this list, AliExpress accepts only one of the two codes in a row. US orders c
 
 **Country:** Australia  
 **Currency:** Australian dollar (AUD)  
-**Valid until:** January 1, 2027
+**Valid:** December 20, 2026 to January 1, 2027
 
 | Discount and minimum order | Promo codes (use one) |
 | --- | --- |
@@ -144,7 +144,7 @@ On this list, AliExpress accepts only one of the two codes in a row. US orders c
 
 **Country:** New Zealand  
 **Currency:** New Zealand dollar (NZD)  
-**Valid until:** January 1, 2027
+**Valid:** December 20, 2026 to January 1, 2027
 
 | Discount and minimum order | Promo codes (use one) |
 | --- | --- |
@@ -164,7 +164,7 @@ On this list, AliExpress accepts only one of the two codes in a row. US orders c
 
 **Country:** Ukraine  
 **Currency:** hryvnia (UAH)  
-**Valid until:** January 1, 2027
+**Valid:** December 20, 2026 to January 1, 2027
 
 | Discount and minimum order | Promo codes (use one) |
 | --- | --- |
@@ -184,7 +184,7 @@ On this list, AliExpress accepts only one of the two codes in a row. US orders c
 
 **Country:** Saudi Arabia  
 **Currency:** Saudi riyal (SAR)  
-**Valid until:** January 1, 2027
+**Valid:** December 20, 2026 to January 1, 2027
 
 | Discount and minimum order | Promo codes (use one) |
 | --- | --- |
@@ -204,7 +204,7 @@ On this list, AliExpress accepts only one of the two codes in a row. US orders c
 
 **Country:** United Arab Emirates  
 **Currency:** UAE dirham (AED)  
-**Valid until:** January 1, 2027
+**Valid:** December 20, 2026 to January 1, 2027
 
 | Discount and minimum order | Promo codes (use one) |
 | --- | --- |
@@ -224,7 +224,7 @@ On this list, AliExpress accepts only one of the two codes in a row. US orders c
 
 **Country:** Kuwait  
 **Currency:** Kuwaiti dinar (KWD)  
-**Valid until:** January 1, 2027
+**Valid:** December 20, 2026 to January 1, 2027
 
 | Discount and minimum order | Promo codes (use one) |
 | --- | --- |
@@ -244,7 +244,7 @@ On this list, AliExpress accepts only one of the two codes in a row. US orders c
 
 **Country:** Qatar  
 **Currency:** Qatari riyal (QAR)  
-**Valid until:** January 1, 2027
+**Valid:** December 20, 2026 to January 1, 2027
 
 | Discount and minimum order | Promo codes (use one) |
 | --- | --- |
@@ -264,7 +264,7 @@ On this list, AliExpress accepts only one of the two codes in a row. US orders c
 
 **Country:** Oman  
 **Currency:** Omani rial (OMR)  
-**Valid until:** January 1, 2027
+**Valid:** December 20, 2026 to January 1, 2027
 
 | Discount and minimum order | Promo codes (use one) |
 | --- | --- |
@@ -284,7 +284,7 @@ On this list, AliExpress accepts only one of the two codes in a row. US orders c
 
 **Country:** Bahrain  
 **Currency:** Bahraini dinar (BHD)  
-**Valid until:** January 1, 2027
+**Valid:** December 20, 2026 to January 1, 2027
 
 | Discount and minimum order | Promo codes (use one) |
 | --- | --- |
@@ -304,7 +304,7 @@ On this list, AliExpress accepts only one of the two codes in a row. US orders c
 
 **Country:** Brazil  
 **Currency:** Brazilian real (BRL)  
-**Valid until:** January 1, 2027
+**Valid:** December 20, 2026 to January 1, 2027
 
 | Discount and minimum order | Promo codes (use one) |
 | --- | --- |
@@ -324,7 +324,7 @@ On this list, AliExpress accepts only one of the two codes in a row. US orders c
 
 **Country:** Mexico  
 **Currency:** Mexican peso (MXN)  
-**Valid until:** January 1, 2027
+**Valid:** December 20, 2026 to January 1, 2027
 
 | Discount and minimum order | Promo codes (use one) |
 | --- | --- |
@@ -344,7 +344,7 @@ On this list, AliExpress accepts only one of the two codes in a row. US orders c
 
 **Country:** Chile  
 **Currency:** Chilean peso (CLP)  
-**Valid until:** January 1, 2027
+**Valid:** December 20, 2026 to January 1, 2027
 
 | Discount and minimum order | Promo codes (use one) |
 | --- | --- |
@@ -364,7 +364,7 @@ On this list, AliExpress accepts only one of the two codes in a row. US orders c
 
 **Country:** Colombia  
 **Currency:** Colombian peso (COP)  
-**Valid until:** January 1, 2027
+**Valid:** December 20, 2026 to January 1, 2027
 
 | Discount and minimum order | Promo codes (use one) |
 | --- | --- |
@@ -384,7 +384,7 @@ On this list, AliExpress accepts only one of the two codes in a row. US orders c
 
 **Country:** Peru  
 **Currency:** Peruvian sol (PEN)  
-**Valid until:** January 1, 2027
+**Valid:** December 20, 2026 to January 1, 2027
 
 | Discount and minimum order | Promo codes (use one) |
 | --- | --- |
@@ -404,7 +404,7 @@ On this list, AliExpress accepts only one of the two codes in a row. US orders c
 
 **Country:** Japan  
 **Currency:** Japanese yen (JPY)  
-**Valid until:** January 1, 2027
+**Valid:** December 20, 2026 to January 1, 2027
 
 | Discount and minimum order | Promo codes (use one) |
 | --- | --- |
@@ -424,7 +424,7 @@ On this list, AliExpress accepts only one of the two codes in a row. US orders c
 
 **Country:** Hong Kong  
 **Currency:** Hong Kong dollar (HKD)  
-**Valid until:** January 1, 2027
+**Valid:** December 20, 2026 to January 1, 2027
 
 | Discount and minimum order | Promo codes (use one) |
 | --- | --- |
@@ -444,7 +444,7 @@ On this list, AliExpress accepts only one of the two codes in a row. US orders c
 
 **Country:** Malaysia  
 **Currency:** Malaysian ringgit (MYR)  
-**Valid until:** January 1, 2027
+**Valid:** December 20, 2026 to January 1, 2027
 
 | Discount and minimum order | Promo codes (use one) |
 | --- | --- |
@@ -464,7 +464,7 @@ On this list, AliExpress accepts only one of the two codes in a row. US orders c
 
 **Country:** Philippines  
 **Currency:** Philippine peso (PHP)  
-**Valid until:** January 1, 2027
+**Valid:** December 20, 2026 to January 1, 2027
 
 | Discount and minimum order | Promo codes (use one) |
 | --- | --- |
